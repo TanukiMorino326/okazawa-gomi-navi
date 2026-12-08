@@ -216,8 +216,6 @@ const SCHEDULE_2026 = {
   "2026-12-28": "burnable",
   "2026-12-30": "burnable",
   "2026-12-31": "packaging",
-  "2027-01-01": "burnable",
-  "2027-01-02": "nonburnable",
   "2027-01-04": "burnable",
   "2027-01-05": "cans",
   "2027-01-06": "burnable",
